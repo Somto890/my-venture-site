@@ -1,2 +1,10 @@
-# my-venture-site
-A digital portfolio tracking my journey as I build and develop my startup idea from problem to prototype.
+# My Entrepreneurial Journey
+
+## The Problem
+[Describe the problem you found in your community or industry here.]
+
+## The Solution
+[Explain your idea and how it fixes the problem above.]
+
+## My Prototype
+[Describe what you have built so far.]
